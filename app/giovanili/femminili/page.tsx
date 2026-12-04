@@ -19,7 +19,7 @@ const GIOVANILI_FEMMINILI = [
   {
     id: "u14-f",
     categoria: "Under 14 Femminile",
-    text: "Crescita tattica e partecipazione ai primi campionati giovanili regionali.",
+    text: "Presenta 2 squadre. Crescita tattica e partecipazione ai primi campionati giovanili regionali.",
   },
   {
     id: "u15-f",

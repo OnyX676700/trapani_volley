@@ -31,7 +31,7 @@ export const NAV_STRUCTURE: NavItem[] = [
     label: "Giovanili",
     submenu: [
       { label: "Under 12-13-14-15-17 F", href: "/giovanili/femminili" },
-      { label: "Under 17 M", href: "/giovanili/maschili" },
+      { label: "Under 17-19 M", href: "/giovanili/maschili" },
     ],
   },
   { label: "Sponsor & Partner", href: "/sponsor" },

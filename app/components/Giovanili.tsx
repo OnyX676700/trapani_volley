@@ -14,12 +14,12 @@ const GIOVANILI: GiovanileItem[] = [
   {
     id: "u12-15-f",
     categoria: "Under 12-13-14-15-17 Femminile",
-    text: "Percorso completo di crescita tecnica e tattica dedicato al settore giovanile femminile.",
+    text: "Percorso completo di crescita tecnica e tattica dedicato al settore giovanile femminile. L'Under 14 è presente con 2 squadre.",
   },
   {
-    id: "u17-m",
-    categoria: "Under 17 Maschile",
-    text: "Formazione atletica e agonistica per i giovani atleti del settore maschile.",
+    id: "u17-19-m",
+    categoria: "Under 17-19 Maschile",
+    text: "Formazione atletica e agonistica per i giovani atleti del settore maschile, con le categorie Under 17 e Under 19.",
   },
 ];
 

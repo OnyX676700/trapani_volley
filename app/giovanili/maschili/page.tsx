@@ -11,6 +11,11 @@ const GIOVANILI_MASCHILI = [
     categoria: "Under 17 Maschile",
     text: "Percorso di formazione tecnica, tattica e atletica dedicato al settore maschile Under 17.",
   },
+  {
+    id: "u19-m",
+    categoria: "Under 19 Maschile",
+    text: "Percorso di formazione tecnica, tattica e atletica dedicato al settore maschile Under 19.",
+  }
 ];
 
 export default function GiovaniliMaschiliPage() {

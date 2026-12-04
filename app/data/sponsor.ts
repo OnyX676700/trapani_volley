@@ -21,6 +21,7 @@ export const MAIN_SPONSOR: { femminile: SponsorSenzaLivello; maschile: SponsorSe
 export const COLLABORAZIONI: SponsorSenzaLivello[] = [
   { name: "Isla Poke", file: "/img/sponsor/IslaPoke.jpg" },
   { name: "TDS", file: "/img/sponsor/TDS.jpg" },
+  { name: "Protezione Civile", file: "/img/sponsor/ProtezioneCivile.jpg" },
 ];
 
 /* ── Sponsor 2026/2027 ── */
@@ -33,6 +34,7 @@ export const SPONSOR: Sponsor[] = [
   { name: "Studio Immobiliare Punto Casa", file: "/img/sponsor/PuntoCasa.jpg", livello: "oro" },
   { name: "Frali Srl / Il Gattopardo", file: "/img/sponsor/Gattopardo.jpg", livello: "oro" },
   { name: "Corsini Franchising Srl", file: "/img/sponsor/Corsini.jpg", livello: "oro" },
+  { name: "Quelli della Notte", file: "/img/sponsor/QuelliDellaNotte.jpg", livello: "oro" },
 
   // Argento
   { name: "Amico Colori", file: "/img/sponsor/AmicoColori.jpg", livello: "argento" },
@@ -48,6 +50,8 @@ export const SPONSOR: Sponsor[] = [
   { name: "Automondo", file: "/img/sponsor/Automondo.jpg", livello: "argento" },
   { name: "Lucri Prospetti", file: "/img/sponsor/LucriProspetti.jpg", livello: "argento" },
   { name: "Simone Manno", file: "/img/sponsor/SimoneManno.jpg", livello: "argento" },
+  { name: "Idrosistemi", file: "/img/sponsor/Idrosistemi.jpg", livello: "argento" },
+  { name: "Alexa Medical", file: "/img/sponsor/AlexaMedical.jpg", livello: "argento" },
 
   // Bronzo
   { name: "Elite Island", file: "/img/sponsor/EliteIsland.jpg", livello: "bronzo" },
@@ -55,4 +59,6 @@ export const SPONSOR: Sponsor[] = [
   { name: "Aries", file: "/img/sponsor/Aries.jpg", livello: "bronzo" },
   { name: "Caffè Alberti", file: "/img/sponsor/CaffeAlberti.jpg", livello: "bronzo" },
   { name: "Benito Manno", file: "/img/sponsor/BenitoManno.jpg", livello: "bronzo" },
+  { name: "Fazio Energia", file: "/img/sponsor/FazioEnergia.jpg", livello: "bronzo" },
+  { name: "Astor", file: "/img/sponsor/Astor.jpg", livello: "bronzo" },
 ];

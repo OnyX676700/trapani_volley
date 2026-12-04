@@ -19,17 +19,16 @@ const LIVELLI: Membro[][] = [
   // Livello 1 — vertice
   [{ nome: "Rocco Poma", ruolo: "Presidente", image: "/img/staff/Poma.jpg" }],
   // Livello 2
-  [{ nome: "Mimmo Grimaldi", ruolo: "Vicepresidente", image: "/img/staff/Grimaldi.jpg" }],
+  [{ nome: "Mimmo Grimaldi", ruolo: "Vicepresidente e Direttore Sportivo", image: "/img/staff/Grimaldi.jpg" }],
   // Livello 3
   [{ nome: "Daniela Del Giudice", ruolo: "Team Manager", image: "/img/staff/DelGiudice.jpg" }],
-  // Livello 4 — comunicazione/social, come da posizione in Imoco
+  // Livello 4 — comunicazione/social
   [{ nome: "Francesco Oddo", ruolo: "Grafico & Social Media Manager", image: "/img/staff/FrancescoOddo.jpg" }],
-  // Livello 5 — base della piramide: dirigenti e collaboratori
+  // Livello 5 — dirigenti
   [
-    { nome: "Rino Fontana", ruolo: "Dirigente", image: "/img/staff/Rino.jpg" },
-    { nome: "Maurizio Virgilio", ruolo: "Dirigente", image: "/img/staff/Virgilio.jpg" },
-    { nome: "Santo Vassallo", ruolo: "Dirigente", image: "/img/staff/Vassallo.jpg" },
-    { nome: "Ignazio Vario", ruolo: "Collaboratore", image: "/img/staff/IVario.jpg" },
+    { nome: "Ignazio Vario", ruolo: "Dirigente", image: "/img/staff/IVario.jpg" },
+    { nome: "Iovino", ruolo: "Dirigente", image: "/img/staff/RosarioIovino.jpg" },
+    { nome: "Di Discordia", ruolo: "Dirigente", image: "/img/staff/DiegoDiDiscordia.jpg" },
   ],
 ];
 
